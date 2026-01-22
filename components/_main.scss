@@ -1,0 +1,14 @@
+.tours {
+    background-color: #010A20;
+
+    &_top {
+        background: linear-gradient(180deg, #010A20 0%, rgba(1, 10, 32, 0) 100%) url(../img/first-bg-tours.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+
+        &--content {
+            width: 100%;
+
+        }
+    }
+}
