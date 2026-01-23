@@ -267,10 +267,17 @@ a {
   }
 }
 @media (max-width: 1780px) {
+  .header_bottom {
+    padding-bottom: 40px;
+  }
+  .header_bottom--container {
+    padding-top: 45px;
+  }
   .header_bottom--container--content {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
+    padding-top: 54px;
   }
   .header_bottom--container--content--img {
     display: block;
@@ -283,7 +290,7 @@ a {
   .header_bottom--absolute--button {
     bottom: 50%;
     right: 50%;
-    transform: translate(44%, -94%);
+    transform: translate(-474%, -106%);
   }
 }
 @media (max-width: 1440px) {
