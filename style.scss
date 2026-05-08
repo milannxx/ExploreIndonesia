@@ -10,6 +10,36 @@ a {
     text-decoration: none;
 }
 
+.box {
+    position: relative;
+}
+
+.button {
+    position: absolute;
+    top: -52px;
+    right: 99px;
+    width: 104px;
+    height: 104px;
+    border: none;
+    background-color: #DD2242;
+    border-radius: 100px;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+
+    &:hover {
+        background-color: white;
+
+        .button_svg {
+            fill: #DD2242;
+        }
+    }
+
+    &_svg {
+        transition: 0.3s ease-in-out;
+        fill: white;
+    }
+}
+
 @import './components/header';
 @import './components/main';
 @import './components/footer';

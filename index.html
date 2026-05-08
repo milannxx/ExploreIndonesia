@@ -6,10 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 </head>
 
 <body>
-    <header class="header">
+    <header class="header" id="header">
         <section class="header_top">
             <div class="header_top--left">
                 <img src="img/logo.svg" alt="image">
@@ -22,7 +26,28 @@
             </div>
             <div class="header_top--box">
                 <img src="img/loupe-header.svg" alt="image">
-                <button class="header_top--box--button"><img src="img/burger-menu.svg" alt="image"></button>
+                <button class="header_top--box--button" id="burgerBtn">
+                    <img src="img/burger-menu.svg" alt="menu">
+                </button>
+                <nav class="header_top--menu" id="menu">
+                    <button class="header_top--menu--close" id="closeBtn">
+                        ×
+                    </button>
+                    <ul class="header_top--menu--list">
+                        <li class="header_top--menu--item">
+                            <a href="#" class="header_top--menu--link">Destinations</a>
+                        </li>
+                        <li class="header_top--menu--item">
+                            <a href="#" class="header_top--menu--link">Experiences</a>
+                        </li>
+                        <li class="header_top--menu--item">
+                            <a href="#" class="header_top--menu--link">About</a>
+                        </li>
+                        <li class="header_top--menu--item">
+                            <a href="#" class="header_top--menu--link">Gallery</a>
+                        </li>
+                    </ul>
+                </nav>
             </div>
         </section>
         <section class="header_bottom">
@@ -30,7 +55,7 @@
                 <div class="header_bottom--elements--slider">
                     <div class="header_bottom--elements--slider--borders">
                         <div class="header_bottom--elements--slider--borders--pink"></div>
-                        <div class="header_bottom--elements--slider--borders--white"></div>                        
+                        <div class="header_bottom--elements--slider--borders--white"></div>
                     </div>
                     <p class="header_bottom--elements--slider--text">01</p>
                 </div>
@@ -38,7 +63,7 @@
                     <p class="header_bottom--elements--letters--text">Fb</p>
                     <p class="header_bottom--elements--letters--text">In</p>
                     <p class="header_bottom--elements--letters--text">Tw</p>
-                </div>                    
+                </div>
             </div>
             <div class="header_bottom--container">
                 <h1 class="header_bottom--container--title">explore indonesia</h1>
@@ -48,29 +73,33 @@
                         <div class="header_bottom--container--content--box--card">
                             <p class="header_bottom--container--content--box--card--number">01</p>
                             <h5 class="header_bottom--container--content--box--card--title">Title here</h5>
-                            <p class="header_bottom--container--content--box--card--text">Lorem ipsum dolor sit amet et amet ist ame.</p>
+                            <p class="header_bottom--container--content--box--card--text">Lorem ipsum dolor sit amet et
+                                amet ist ame.</p>
                         </div>
                         <div class="header_bottom--container--content--box--card">
                             <p class="header_bottom--container--content--box--card--number">02</p>
                             <h5 class="header_bottom--container--content--box--card--title">Title here</h5>
-                            <p class="header_bottom--container--content--box--card--text">Lorem ipsum dolor sit amet et amet ist ame.</p>
+                            <p class="header_bottom--container--content--box--card--text">Lorem ipsum dolor sit amet et
+                                amet ist ame.</p>
                         </div>
                         <div class="header_bottom--container--content--box--card">
-                            <p class="header_bottom--container--content--box--card--number">03</p>  
+                            <p class="header_bottom--container--content--box--card--number">03</p>
                             <h5 class="header_bottom--container--content--box--card--title">Title here</h5>
-                            <p class="header_bottom--container--content--box--card--text">Lorem ipsum dolor sit amet et amet ist ame.</p>
+                            <p class="header_bottom--container--content--box--card--text">Lorem ipsum dolor sit amet et
+                                amet ist ame.</p>
                         </div>
                     </div>
                     <img class="header_bottom--container--content--img" src="img/header-bottom-img.png" alt="image">
                 </div>
             </div>
             <div class="header_bottom--absolute">
-                <img class="header_bottom--absolute--img" src="img/header-bottom-img.png" alt="image">      
+                <img class="header_bottom--absolute--img" src="img/header-bottom-img.png" alt="image">
                 <button class="header_bottom--absolute--button">
-                    <svg class="header_bottom--absolute--button--svg" width="21" height="26" viewBox="0 0 21 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M0 0V25.6667L20.1772 12.8333L0 0Z"/>
-                    </svg>                          
-                </button> 
+                    <svg class="header_bottom--absolute--button--svg" width="21" height="26" viewBox="0 0 21 26"
+                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 0V25.6667L20.1772 12.8333L0 0Z" />
+                    </svg>
+                </button>
             </div>
         </section>
     </header>
@@ -78,13 +107,13 @@
         <section class="tours">
             <div class="tours_top">
                 <div class="tours_top--content">
-                    <img src="img/first-img-tours.png" alt="image">
+                    <img class="tours_top--content--img" src="img/first-img-tours.png" alt="image">
                     <div class="tours_top--content--box">
                         <h4 class="tours_top--content--box--title">The walkways of Indonesia spellbind</h4>
                         <p class="tours_top--content--box--text">
-                            Lorem ipsum dolor sit amet, consectetur adip 
-                            iscing elit. Fusce commodo magna et libero 
-                            mollis rhoncus. 
+                            Lorem ipsum dolor sit amet, consectetur adip
+                            iscing elit. Fusce commodo magna et libero
+                            mollis rhoncus.
                         </p>
                         <button class="tours_top--content--box--button">Learn More</button>
                     </div>
@@ -95,17 +124,198 @@
                     <div class="tours_bottom--content--box">
                         <h4 class="tours_bottom--content--box--title">Perfect beaches exude relaxation and fun</h4>
                         <p class="tours_bottom--content--box--text">
-                            Lorem ipsum dolor sit amet, consectetur adip 
-                            iscing elit. Fusce commodo magna et libero 
-                            mollis rhoncus. 
+                            Lorem ipsum dolor sit amet, consectetur adip
+                            iscing elit. Fusce commodo magna et libero
+                            mollis rhoncus.
                         </p>
                         <button class="tours_bottom--content--box--button">Learn More</button>
                     </div>
-                    <img src="img/second-img-tours.png" alt="image">
+                    <img class="tours_bottom--content--img" src="img/second-img-tours.png" alt="image">
+                </div>
+            </div>
+        </section>
+        <section class="secrets">
+            <div class="secrets_container">
+                <h3 class="secrets_container--title">Explore Our Secrets</h3>
+                <div class="secrets_slider_wrapper">
+                    <button class="slider_arrow prev">❮</button>
+
+                    <div class="swiper secrets_slider_viewport">
+                        <div class="swiper-wrapper" id="secretsTrack">
+                            <div class="swiper-slide"><img src="img/secrets-first-img.svg" alt="image"></div>
+                            <div class="swiper-slide"><img src="img/secrets-second-img.png" alt="image"></div>
+                            <div class="swiper-slide"><img src="img/secrets-third-img.png" alt="image"></div>
+                            <div class="swiper-slide"><img src="img/adaptive-img-secret.png" alt="image"></div>
+                            <div class="swiper-slide"><img src="img/adaptive-img-secret.png" alt="image"></div>
+                        </div>
+                    </div>
+
+                    <button class="slider_arrow next">❯</button>
+                </div>
+
+                <div class="swiper-pagination"></div>
+            </div>
+            <div class="secrets_numbers">
+                <div class="secrets_numbers--content">
+                    <h3 class="secrets_numbers--content--title">By The Numbers</h3>
+                    <p class="secrets_numbers--content--text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing
+                        elit. Fusce commodo magna et libero.Lorem ipsum
+                        dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                    <div class="secrets_numbers--content--box">
+                        <div class="secrets_numbers--content--box--card">
+                            <h5 class="secrets_numbers--content--box--card--title">100+</h5>
+                            <p class="secrets_numbers--content--box--card--text">
+                                Lorem ipsum dolor sit amet,
+                                consectetur adipiscing elit. Fusce
+                                commodo magna et libero.
+                            </p>
+                        </div>
+                        <div class="secrets_numbers--content--box--card">
+                            <h5 class="secrets_numbers--content--box--card--title">43,000+</h5>
+                            <p class="secrets_numbers--content--box--card--textSecond">
+                                Lorem ipsum dolor sit amet, consectetur
+                                adipiscing elit. Fusce commodo.
+                            </p>
+                        </div>
+                        <div class="secrets_numbers--content--box--card">
+                            <h5 class="secrets_numbers--content--box--card--title">30+</h5>
+                            <p class="secrets_numbers--content--box--card--text">
+                                Lorem ipsum dolor sit amet,
+                                consectetur adipiscing elit. Fusce
+                                commodo magna et libero.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="hills">
+            <h2 class="hills_title">Our hills and valleys are like nothing you’ve seen.</h2>
+            <p class="hills_text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing
+                elit. Fusce sit amet magna commodo, tempus dolor
+                sit amet, laoreet elit. Donec mauris tortor.
+            </p>
+            <button class="hills_button">Learn More</button>
+        </section>
+        <section class="life">
+            <div class="life_container">
+                <h2 class="life_container--title">Live a life like you wouldn’t imagine, experience a life you wouldn’t
+                    expect.</h2>
+                <img class="life_container--img" src="./img/life-img-first.png" alt="image">
+                <img class="life_container--imgAdaptive" src="./img/life-img-first-adaptive.png" alt="image">
+                <div class="life_container--box">
+                    <img src="img/life-img-second.png" alt="image">
+                    <div class="life_container--box--textsFirst">
+                        <h5 class="life_container--box--textsFirst--title">In The Country</h5>
+                        <p class="life_container--box--textsFirst--subtitle">Lorem ipsum dolor sit amet, consectetur
+                            adipiscing elit. Phasellus dapibus mauris in lectus tempus.</p>
+                    </div>
+                    <img src="./img/life-img-third.png" alt="image">
+                    <div class="life_container--box--textsSecond">
+                        <h5 class="life_container--box--textsSecond--title">In The City</h5>
+                        <p class="life_container--box--textsSecond--subtitle">Lorem ipsum dolor sit amet, consectetur
+                            adipiscing elit. Phasellus dapibus mauris in.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="gallery">
+            <h2 class="gallery_title">Photo Gallery</h2>
+            <p class="gallery_text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus dapibus mauris in
+                lectus tempus, eget tincidunt.</p>
+            <div class="gallery_container">
+                <img class="gallery_container--imgFirst" src="./img/gallery-first.png" alt="image">
+                <img class="gallery_container--imgSecond" src="img/gallery-second.png" alt="image">
+                <img class="gallery_container--imgThird" src="img/gallery-third.png" alt="image">
+                <img class="gallery_container--imgFourth" src="img/gallery-fourth.png" alt="image">
+                <img class="gallery_container--imgFifth" src="img/gallery-fifth.png" alt="image">
+                <img class="gallery_container--imgSixth" src="img/gallery-sixth.png" alt="image">
+            </div>
+        </section>
+        <section class="planning">
+            <div class="planning_container">
+                <h2 class="planning_container--title">Getting there</h2>
+                <div class="planning_container_box">
+                    <img class="planning_container_box--absolute" src="img/Line.svg" alt="line">
+                    <div class="planning_container_box_step1">
+                        <img class="planning_container_box_step1--num" src="img/first-number.svg" alt="num">
+                        <div class="planning_container_box_step1--texts">
+                            <h3 class="planning_container_box_step1--texts--title">Bookings your flights</h3>
+                            <p class="planning_container_box_step1--texts--text">Lorem ipsum dolor sit amet, consectetur
+                                adipiscing elit. Phasellus dapibus mauris in
+                                lectus tempus, eget tincidunt lacus varius. Sed euismod orci dictum faucibus malesuada.
+                                Praesent sed eros tincidunt, viverra neque auctor, lobortis enim.</p>
+                        </div>
+                    </div>
+                    <div class="planning_container_box_step2">
+                        <img class="planning_container_box_step2--num" src="img/second-number.svg" alt="num">
+                        <div class="planning_container_box_step2--texts">
+                            <h3 class="planning_container_box_step2--texts--title">Choosing your hotel</h3>
+                            <p class="planning_container_box_step2--texts--text">Lorem ipsum dolor sit amet, consectetur
+                                adipiscing elit. Phasellus dapibus mauris in
+                                lectus tempus, eget tincidunt lacus varius. Sed euismod orci dictum faucibus malesuada.
+                                Praesent sed eros tincidunt, viverra neque auctor, lobortis enim.</p>
+                            <div class="planning_container_box_step2--texts--bottom">
+                                <img class="planning_container_box_step2--texts--bottom--img" src="img/getting-moto.png"
+                                    alt="video">
+                                <div class="planning_container_box_step2--texts--bottom--right">
+                                    <h3 class="planning_container_box_step2--texts--bottom--right--title">Travelling
+                                        there</h3>
+                                    <p class="planning_container_box_step2--texts--bottom--right--text">Lorem ipsum
+                                        dolor sit amet, consectetur adipiscing elit. Phasellus dapibus mauris in lectus
+                                        tempus, eget tincidunt.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="planning_container_box_step3">
+                        <img class="planning_container_box_step3--num" src="img/third-number.svg" alt="num">
+                        <div class="planning_container_box_step3--texts">
+                            <h3 class="planning_container_box_step3--texts--title">Planning your experiences</h3>
+                            <p class="planning_container_box_step3--texts--text">Lorem ipsum dolor sit amet, consectetur
+                                adipiscing elit. Phasellus dapibus mauris in lectus tempus, eget tincidunt lacus varius.
+                            </p>
+                            <button class="planning_container_box_step3--texts--button">Learn More</button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
+    <div class="box">
+        <button  class="button">
+            <svg class="button_svg" width="39" height="22" viewBox="0 0 39 22" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M37.292 16.6276C38.3222 17.6577 38.3222 19.328 37.292 20.3581C36.2618 21.3883 34.5916 21.3883 33.5614 20.3581L19.1386 5.9353L4.5032 20.5707C3.47303 21.6008 1.8028 21.6008 0.772627 20.5707C-0.257543 19.5405 -0.257542 17.8703 0.772628 16.8401L16.6276 0.985154C17.1526 0.460123 17.8439 0.202677 18.532 0.212815C19.4942 -0.199392 20.6516 -0.0127879 21.437 0.772628L37.292 16.6276Z" />
+            </svg>
+        </button>
+    </div>
+
+    <footer class="footer">
+        <section class="footer_container">
+            <div class="footer_container--left">
+                <img src="img/logo-footer.png" alt="image">
+                <div class="footer_container--left--content">
+                    <a class="footer_container--left--content--link" href="#">About</a>
+                    <a class="footer_container--left--content--link" href="#">Pricing</a>
+                    <a class="footer_container--left--content--link" href="#">Company</a>
+                    <a class="footer_container--left--content--link" href="#">Blog</a>
+                </div>
+            </div>
+            <div class="footer_container--right">
+                <div class="footer_container--right--elements">
+                    <img src="img/Facebook.svg" alt="image">
+                    <img src="img/Linkedin.svg" alt="image">
+                    <img src="img/Google.svg" alt="image">
+                </div>
+                <p class="footer_container--right--text">Copyright © 2019</p>
+            </div>
+        </section>
+    </footer>
     <script src="script.js"></script>
 </body>
 

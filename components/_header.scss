@@ -1,5 +1,5 @@
 .header {
-    background-image: url(../img/header-bg.png);
+    background-image: url(./img/header-background.png);
     background-size: cover;
     background-repeat: no-repeat;
 
@@ -46,6 +46,76 @@
 
             &--button {
                 display: none;
+                cursor: pointer;
+            }
+        }
+
+
+        &--menu {
+            position: fixed;
+            top: 0;
+            right: 0;
+            height: 100%;
+            width: 50%;
+            background: #020C21;
+            display: block;
+            padding-top: 120px;
+            transform: translateX(100%);
+            opacity: 0;
+            visibility: hidden;
+            transition:
+                transform 0.45s cubic-bezier(.77, 0, .18, 1),
+                opacity 0.3s ease;
+            will-change: transform;
+            z-index: 1000;
+
+            &--close {
+                position: absolute;
+                top: 30px;
+                right: 30px;
+                background: none;
+                border: none;
+                cursor: pointer;
+                font-family: DM Sans;
+                font-weight: 700;
+                font-size: 28px;
+                line-height: 46px;
+                color: #fff;
+                transition: 0.3s ease-in-out;
+            
+                &:hover {
+                    color: #DD2242;
+                    font-size: 36px;
+                }
+            }
+
+            &--list {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 40px;
+                list-style: none;
+            }
+
+            &.active {
+                transform: translateX(0);
+                opacity: 1;
+                visibility: visible;
+            }
+
+            &--link {
+                font-family: DM Sans;
+                font-weight: 700;
+                font-size: 20px;
+                line-height: 46px;
+                letter-spacing: 0%;
+                text-align: center;
+                color: #fff;
+                transition: 0.3s ease-in-out;
+
+                &:hover {
+                    color: #DD2242;
+                    font-size: 22px;
+                }
             }
         }
     }
@@ -84,7 +154,7 @@
                         background-color: #DD2242;
                         box-shadow: 0px 4px 4px 0px #00000073;
                     }
-    
+
                     &--white {
                         width: 2px;
                         height: 296px;
@@ -159,6 +229,7 @@
                 width: 271px;
                 height: 82px;
                 border-radius: 211px;
+                cursor: pointer;
             }
 
             &--content {
@@ -224,7 +295,7 @@
                 right: 0;
                 bottom: 0;
             }
-            
+
             &--button {
                 padding: 27px 26px 25px 31px;
                 border-radius: 50px;
@@ -235,18 +306,19 @@
                 bottom: 88px;
                 border: none;
                 transition: 0.3s ease-in-out;
+                cursor: pointer;
 
                 &:hover {
                     background-color: #000;
+
+                    .header_bottom--absolute--button--svg {
+                        fill: #fff;
+                    }
                 }
 
                 &--svg {
                     fill: #000;
                     transition: 0.3s ease-in-out;
-
-                    &:hover {
-                        fill: #fff;
-                    }
                 }
             }
         }
